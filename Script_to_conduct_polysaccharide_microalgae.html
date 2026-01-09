@@ -1,0 +1,1036 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Script to conduct “A comprehensive overview on microalgae and cyanobacteria derived polysaccharides: Extraction, structural chemistry, techno-functional and bioactive properties”</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	justify-content: space-between;
+}
+
+.column {
+	padding: 0 1em;
+}
+
+.column:first-child {
+	padding-left: 0;
+}
+
+.column:last-child {
+	padding-right: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="2e382d24-cb91-8087-9987-cede3e1baf51" class="page sans"><header><h1 class="page-title" dir="auto">Script to conduct “<strong>A comprehensive overview on microalgae and cyanobacteria derived polysaccharides: Extraction, structural chemistry, techno-functional and bioactive properties”</strong></h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><h2 id="2e382d24-cb91-8078-8792-d54cc6c75360" class="">OrthoFinder</h2></div><div style="display:contents" dir="auto"><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" integrity="sha512-7Z9J3l1+EYfeaPKcGXu3MS/7T+w19WtKQY/n+xzmw4hZhJ9tyYmcUS+4QqAlzhicE5LAfMQSF3iFTK9bQdTxXg==" crossorigin="anonymous" referrerPolicy="no-referrer"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerPolicy="no-referrer"/><pre id="2e382d24-cb91-809f-b47d-edf76e8bd90c" class="code code-wrap"><code class="language-Shell" style="white-space:pre-wrap;word-break:break-all">module load bio/orthofinder-2.5.5
+
+orthofinder \
+-t 16 \
+-f /torun_orthofinder/ \
+-o /result_orthofinder/</code></pre></div><div style="display:contents" dir="auto"><h2 id="2e382d24-cb91-809c-888b-f6868fbbf32f" class="">Betweeen OrthoFinder and CAFE</h2></div><div style="display:contents" dir="auto"><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" integrity="sha512-7Z9J3l1+EYfeaPKcGXu3MS/7T+w19WtKQY/n+xzmw4hZhJ9tyYmcUS+4QqAlzhicE5LAfMQSF3iFTK9bQdTxXg==" crossorigin="anonymous" referrerPolicy="no-referrer"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerPolicy="no-referrer"/><pre id="2e382d24-cb91-8027-a682-e341acc1e6e4" class="code code-wrap"><code class="language-Shell" style="white-space:pre-wrap;word-break:break-all">#1 root by Figtree and output NEWICK under CAFE local
+#open SpeciesTreerooted_node_labels.txt
+#export NEWICK as root_figtree.txt
+#2 confirm properties in R and modify the tipnames to match orthofinder
+library(TreeTools)
+library(phytools)
+
+#setup two location
+CAFE_path &lt;- &quot;cafe/&quot;
+ORTHO_path &lt;- &quot;orthofinder/&quot;
+
+#check tree
+#re root in figtree
+figtree &lt;- ape::read.tree(paste0(CAFE_path, &quot;root_figtree.txt&quot;))
+is.ultrametric(figtree)
+is.rooted(figtree)
+is.binary(figtree)
+figtree$edge.length
+plot(figtree)
+nodelabels()
+
+#change tip color to match orthofinder
+genecount &lt;- read.csv(paste0(ORTHO_path, &quot;/Orthogroups.GeneCount.tsv&quot;), sep = &quot;\t&quot;)
+figtree$tip.label &lt;- gsub(&quot;\\&#x27;&quot;, &quot;&quot;, gsub(&quot;\\-&quot;, &quot;.&quot;, figtree$tip.label))
+all(figtree$tip.label %in% colnames(genecount))
+
+figtree$tip.label
+
+ult_tree_nnls &lt;- force.ultrametric(figtree, method = &quot;extend&quot;)
+
+is.ultrametric(ult_tree_nnls)
+is.rooted(ult_tree_nnls)
+is.binary(ult_tree_nnls)
+
+ult_tree_nnls$edge.length
+sum(ult_tree_nnls$edge.length == 0)
+ult_tree_nnls$tip.label &lt;- gsub(&quot;\\&#x27;&quot;, &quot;&quot;, ult_tree_nnls$tip.label)
+write.tree(phy = ult_tree_nnls, file = paste0(CAFE_path, &quot;/ult_SpeciesTree_rooted.txt&quot;))
+
+genecount &lt;- read.csv(paste0(ORTHO_path, &quot;Orthogroups.GeneCount.tsv&quot;), sep = &quot;\t&quot;)
+head(genecount)
+colnames(genecount)[1] &lt;- &quot;Family ID&quot;
+#colnames(genecount) &lt;- gsub(&quot;\\.&quot;)
+outdt &lt;- cbind(data.frame(&quot;Desc&quot; = &quot;(null)&quot;), genecount)
+outdt &lt;- outdt[, !(colnames(outdt) %in% &quot;Total&quot;)]
+head(outdt)
+
+write.table(outdt, paste0(CAFE_path, &quot;input_count.txt&quot;), row.names = F, quote = F, sep = &quot;\t&quot;)
+
+intree &lt;- ape::read.tree(paste0(CAFE_path, &quot;/ult_SpeciesTree_rooted.txt&quot;))
+intree$tip.label
+colnames(outdt)
+
+all(intree$tip.label %in% colnames(outdt))
+setdiff(intree$tip.label, colnames(outdt))
+setdiff(colnames(outdt), intree$tip.label)</code></pre></div><div style="display:contents" dir="auto"><h2 id="2e382d24-cb91-800b-99da-f4de6fee8cc6" class="">CAFE</h2></div><div style="display:contents" dir="auto"><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" integrity="sha512-7Z9J3l1+EYfeaPKcGXu3MS/7T+w19WtKQY/n+xzmw4hZhJ9tyYmcUS+4QqAlzhicE5LAfMQSF3iFTK9bQdTxXg==" crossorigin="anonymous" referrerPolicy="no-referrer"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerPolicy="no-referrer"/><pre id="2e382d24-cb91-8092-9d9b-d99ae5890c34" class="code code-wrap"><code class="language-Shell" style="white-space:pre-wrap;word-break:break-all">module load bio/cafe5-1.1
+
+cafe5 \
+-t ult_SpeciesTree_rooted.txt \
+-i input_count.txt \
+-p -k 3</code></pre></div><div style="display:contents" dir="auto"><h2 id="2e382d24-cb91-808d-8fff-f83c4a022ebf" class="">BLASTP</h2></div><div style="display:contents" dir="auto"><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" integrity="sha512-7Z9J3l1+EYfeaPKcGXu3MS/7T+w19WtKQY/n+xzmw4hZhJ9tyYmcUS+4QqAlzhicE5LAfMQSF3iFTK9bQdTxXg==" crossorigin="anonymous" referrerPolicy="no-referrer"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerPolicy="no-referrer"/><pre id="2e382d24-cb91-805f-bcff-f944321b1310" class="code code-wrap"><code class="language-Shell" style="white-space:pre-wrap;word-break:break-all">blastp \
+-query /curated_genes.fasta \
+-db /blastp/prot_db/$filename \
+-out /out_blastp/$filename.txt \
+-outfmt &quot;6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qcovs&quot; \
+-num_threads 4</code></pre></div><div style="display:contents" dir="auto"><h2 id="2e382d24-cb91-809d-a773-ed5086c2894b" class="">match BLASTP result</h2></div><div style="display:contents" dir="auto"><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" integrity="sha512-7Z9J3l1+EYfeaPKcGXu3MS/7T+w19WtKQY/n+xzmw4hZhJ9tyYmcUS+4QqAlzhicE5LAfMQSF3iFTK9bQdTxXg==" crossorigin="anonymous" referrerPolicy="no-referrer"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerPolicy="no-referrer"/><pre id="2e382d24-cb91-8052-a0fc-ff711ed31338" class="code code-wrap"><code class="language-R" style="white-space:pre-wrap;word-break:break-all">library(stringr)
+library(progress)
+library(rentrez)
+library(openxlsx)
+library(ape)
+library(dplyr)
+
+setwd(&quot;./&quot;)
+cafe_count &lt;- read.csv(&quot;/Gamma_count.tab&quot;, sep = &quot;\t&quot;)
+cafe_fam &lt;- read.csv(&quot;/Gamma_family_results.txt&quot;, sep = &quot;\t&quot;)
+sig_cafe_fam &lt;- cafe_fam[cafe_fam$pvalue &lt; 0.05,]
+head(cafe_count)
+
+ortho_count &lt;- read.csv(&quot;./Orthogroups.GeneCount.tsv&quot;, sep = &quot;\t&quot;)
+head(ortho_count)
+
+ortho_group &lt;- read.csv(&quot;./Orthogroups.tsv&quot;, sep = &quot;\t&quot;)
+head(ortho_group)
+
+namecon &lt;- read.xlsx(&quot;./convert_name.xlsx&quot;)
+
+summary_dt &lt;- readRDS(&quot;./summary_cafe_19.rds&quot;)
+
+#write.xlsx(summary_dt, &quot;./summary_cafe_19.xlsx&quot;)
+#check the ortholog group to functions
+sig_summary_dt &lt;- summary_dt %&gt;% dplyr::filter(p_agar &lt; 0.05)
+
+#togetfunc &lt;- ortho_group %&gt;% dplyr::filter(Orthogroup %in% sig_summary_dt$Orthogroup)
+colnames(ortho_group) &lt;- gsub(&quot;\\.protein|_protein&quot;, &quot;&quot;, colnames(ortho_group))
+
+togetfunc &lt;- merge(sig_summary_dt, ortho_group, by.x = &quot;Orthogroup&quot;, by.y = &quot;Orthogroup&quot;, all.x = T, all.y = F)
+
+#get functions from gff 
+    dim(togetfunc)
+    alltogetfunc &lt;- merge(summary_dt, ortho_group, by.x = &quot;Orthogroup&quot;, by.y = &quot;Orthogroup&quot;, all.x = T, all.y = F)
+    allgff &lt;- list.files(&quot;./genome/gff/&quot;)
+    allgff &lt;- allgff[grepl(&quot;gz&quot;, allgff)]
+    
+    sum(gsub(&quot;\\.repaeat*|\\.gene.*|_genomic.*&quot;, &quot;&quot;, allgff) %in% namecon$ncbi)
+    setdiff(gsub(&quot;\\.gene.*|_genomic.*&quot;, &quot;&quot;, allgff), namecon$ncbi) #all gff match with the namecon ncbi
+    
+    for(j in 15+(0:(ncol(alltogetfunc)-15))){
+        #j = 16
+        colnames(alltogetfunc)[j]
+        species &lt;- colnames(alltogetfunc)[j]
+        
+        
+        seqid_row &lt;- c()
+        func_row &lt;- c()
+        prod_row &lt;- c()
+        locus_tag_row &lt;- c()
+        
+        prot_row &lt;- c()
+        uniprot_row &lt;- c()
+        go_row &lt;- c()
+        goid_row &lt;- c()
+        gobp_row &lt;- c()
+        
+        for(k in 1:nrow(alltogetfunc)){
+            #k = 1
+            if(file.exists(paste0(&quot;./genome/uniprot/touniprot/manual/uniprot_result/&quot;, species, &quot;.xlsx&quot;))){
+                #k = 4 #each row
+                eachgff &lt;- read.gff(paste0(&quot;./genome/gff/&quot;, allgff[grep(species, allgff)]))
+                
+                tosearch &lt;- unlist(str_split(alltogetfunc[k,colnames(alltogetfunc)[j]], &quot;, &quot;))
+                outgff &lt;- eachgff %&gt;% dplyr::filter(grepl(paste(tosearch, collapse = &quot;|&quot;), attributes)) %&gt;% dplyr::select(seqid, attributes) %&gt;%
+                    dplyr::filter(!duplicated(seqid)) %&gt;% 
+                    dplyr::mutate(functions = str_extract(attributes, &quot;Note=[^;]+&quot;),
+                                  functions = str_replace(functions, &quot;Note=&quot;, &quot;&quot;),
+                                  product = str_extract(attributes, &quot;product=[^;]+&quot;),
+                                  product = str_replace(product, &quot;product=&quot;, &quot;&quot;),
+                                  ID = gsub(&quot;ID=|\\;.*|\\:.*|\\.v5.*|\\.t1.*|gene_id |\&quot;&quot;, &quot;&quot;, attributes),
+                                  Name = str_extract(attributes, &quot;Name=[^;]+&quot;),
+                                  Name = str_replace(Name, &quot;Name=&quot;, &quot;&quot;),
+                                  gene_id = str_extract(attributes, &quot;gene_id [^;]+&quot;),
+                                  gene_id = gsub(&quot;\&quot;&quot;, &quot;&quot;, str_replace(gene_id, &quot;gene_id &quot;, &quot;&quot;)),
+                                  locus_tag = gsub(&quot;locus_tag=&quot;, &quot;&quot;, str_extract(attributes, &quot;locus_tag=[^;]+&quot;))
+                    )
+                
+                if(any(grepl(&quot;chr&quot;, outgff$seqid))){
+                    seqid_out &lt;- paste(unique(na.omit(outgff$ID)), collapse = &quot;, &quot;)    
+                }else{
+                    seqid_out &lt;- paste(unique(na.omit(outgff$seqid)), collapse = &quot;, &quot;)
+                }
+                
+                func_out &lt;- paste(unique(na.omit(outgff$functions)), collapse = &quot;, &quot;)
+                prod_out &lt;- paste(unique(na.omit(outgff$product)), collapse = &quot;, &quot;)
+                locus_tag_out &lt;- paste(unique(na.omit(outgff$locus_tag)), collapse = &quot;, &quot;)
+                
+                #match go terms
+                outgff$locus_tag
+                
+                
+                eachmanual &lt;- openxlsx::read.xlsx(paste0(&quot;./genome/uniprot/touniprot/protogene/&quot;, species, &quot;.xlsx&quot;), sep = &quot;\t&quot;)
+                eachconversion &lt;- openxlsx::read.xlsx(paste0(&quot;./genome/uniprot/touniprot/manual/uniprot_result/&quot;, species, &quot;.xlsx&quot;))
+                
+                togo &lt;- eachconversion %&gt;% dplyr::filter(Gene.Names %in% outgff$locus_tag)
+                
+                prot_out &lt;- paste(unique(unlist(stringr::str_split(togo$Protein.names, &quot;; &quot;))), collapse = &quot;; &quot;)
+                uniprot_out &lt;- paste(unique(unlist(stringr::str_split(togo$Entry, &quot;; &quot;))), collapse = &quot;; &quot;)
+                go_out &lt;- paste(unique(unlist(stringr::str_split(togo$`Gene.Ontology.(GO)`, &quot;; &quot;))), collapse = &quot;; &quot;)
+                goid_out &lt;- paste(unique(unlist(stringr::str_split(togo$Gene.Ontology.IDs, &quot;; &quot;))), collapse = &quot;; &quot;)
+                gobp_out &lt;- paste(unique(unlist(stringr::str_split(togo$`Gene.Ontology.(biological.process)`, &quot;; &quot;))), collapse = &quot;; &quot;)
+                
+            }else{
+                prot_out &lt;- NA
+                uniprot_out &lt;- NA
+                go_out &lt;- NA
+                goid_out &lt;- NA
+                gobp_out &lt;- NA
+                
+                seqid_out &lt;- NA
+                func_out &lt;- NA
+                prod_out &lt;- NA
+                locus_tag_out &lt;- NA
+                
+            }
+            
+            #####add go terms
+            seqid_row &lt;- c(seqid_row, seqid_out)
+            func_row &lt;- c(func_row, func_out)
+            prod_row &lt;- c(prod_row, prod_out)
+            locus_tag_row &lt;- c(locus_tag_row, locus_tag_out)
+            
+            prot_row &lt;- c(prot_row, prot_out)
+            uniprot_row &lt;- c(uniprot_row, uniprot_out)
+            go_row &lt;- c(go_row, go_out)
+            goid_row &lt;- c(goid_row, goid_out)
+            gobp_row &lt;- c(gobp_row, gobp_out)
+            
+            print(paste(j, k, func_out, prod_out))
+        }
+        
+        alltogetfunc[,paste(&quot;seqid&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- seqid_row
+        alltogetfunc[,paste(&quot;function&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- func_row
+        alltogetfunc[,paste(&quot;product&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- prod_row
+        alltogetfunc[,paste(&quot;locus_tag&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- locus_tag_row
+        
+        alltogetfunc[,paste(&quot;prot&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- prot_row
+        alltogetfunc[,paste(&quot;uniprot&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- uniprot_row
+        alltogetfunc[,paste(&quot;go&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- go_row
+        alltogetfunc[,paste(&quot;goid&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- goid_row
+        alltogetfunc[,paste(&quot;gobp&quot;, colnames(alltogetfunc)[j], collapse = &quot;_&quot;)] &lt;- gobp_row
+        
+    }
+    
+    write_rds(alltogetfunc, &quot;./cafe/orthogenefunction_go_19.rds&quot;)
+    write.xlsx(alltogetfunc, &quot;./cafe/orthogenefunction_go_19.xlsx&quot;)
+    
+
+#blast result
+    
+    blastp_path &lt;- &quot;./genome/toblast/out_blastp/&quot;
+    blastp_file &lt;- list.files(blastp_path)
+    
+    # Define filter criteria
+    evalue_threshold &lt;- 1e-5
+    pident_threshold &lt;- 30
+    qcovs_threshold &lt;- 50
+    
+    all_filtered_blast_df &lt;- c()
+    for(i in 1:length(blastp_file)){
+        #i = 1
+        blast_df &lt;- read.table(paste0(&quot;./genome/toblast/out_blastp/&quot;,blastp_file[i]), sep = &quot;\t&quot;, header = FALSE)
+        
+        # Assign headers to the data frame
+        colnames(blast_df) &lt;- c(&quot;query_id&quot;, &quot;subject_id&quot;, &quot;pident&quot;, &quot;length&quot;, &quot;mismatch&quot;, 
+                                &quot;gapopen&quot;, &quot;qstart&quot;, &quot;qend&quot;, &quot;sstart&quot;, &quot;send&quot;, &quot;evalue&quot;, &quot;bitscore&quot;, &quot;qcovs&quot;)    
+        
+        # Apply filters
+        filtered_blast_df &lt;- subset(blast_df, evalue &lt;= evalue_threshold &amp; pident &gt;= pident_threshold &amp; qcovs &gt;= qcovs_threshold) %&gt;%
+            group_by(query_id) %&gt;%
+            slice_max(pident, with_ties = FALSE)
+        
+        filtered_blast_df$species &lt;- gsub(&quot;.txt&quot;, &quot;&quot;, blastp_file[i])
+        
+        all_filtered_blast_df &lt;- rbind(all_filtered_blast_df, filtered_blast_df)
+        dim(filtered_blast_df[!duplicated(filtered_blast_df$query_id),])
+    }
+    
+    all_filtered_blast_df %&gt;% dplyr::group_by(species) %&gt;% dplyr::summarise(count = n())
+
+    all(all_filtered_blast_df[all_filtered_blast_df$species %in% &quot;GCA_022539475.1_USP_GDom_1.0&quot;,]$query_id %in% blast_df$query_id)
+    
+    
+    
+    all_filtered_blast_df$Species &lt;- namecon[match(all_filtered_blast_df$species, namecon$ncbi),]$species
+    
+    all_filtered_blast_df %&gt;% filter(Species != &quot;Gracilaria_domingensis&quot;) %&gt;% distinct(query_id) %&gt;% dplyr::summarise(n = n())
+    all_filtered_blast_df %&gt;% filter(Species != &quot;Gracilaria_domingensis&quot;) %&gt;% dplyr::distinct(Species) %&gt;% dplyr::summarise(n = n())
+    
+    length(unique(all_filtered_blast_df[!(all_filtered_blast_df$Species %in% &quot;Gracilaria_domingensis&quot;),]$query_id))
+    length(unique(all_filtered_blast_df[!(all_filtered_blast_df$Species %in% &quot;Gracilaria_domingensis&quot;),]$Species))
+    
+#ortho with blast query from GDom
+    head(ortho_group)
+    colnames(ortho_group)    
+
+    ortho_group$GCA_022539475.1_USP_GDom_1.0
+    
+    blast_dom &lt;- read.table(paste0(&quot;./genome/toblast/out_blastp/GCA_022539475.1_USP_GDom_1.0.txt&quot;), sep = &quot;\t&quot;, header = FALSE)
+    colnames(blast_dom) &lt;- c(&quot;query_id&quot;, &quot;subject_id&quot;, &quot;pident&quot;, &quot;length&quot;, &quot;mismatch&quot;, 
+                            &quot;gapopen&quot;, &quot;qstart&quot;, &quot;qend&quot;, &quot;sstart&quot;, &quot;send&quot;, &quot;evalue&quot;, &quot;bitscore&quot;, &quot;qcovs&quot;)  
+    filtered_dom &lt;- subset(blast_dom, evalue &lt;= evalue_threshold &amp; pident &gt;= pident_threshold &amp; qcovs &gt;= qcovs_threshold) %&gt;%
+        group_by(query_id) %&gt;%
+        slice_max(pident, with_ties = FALSE)
+    dim(filtered_dom) 
+    setdiff(blast_df$query_id, filtered_dom$query_id)
+    
+    filtered_dom_three &lt;- blast_dom %&gt;% dplyr::filter(query_id %in% setdiff(blast_df$query_id, filtered_dom$query_id)) %&gt;%
+        group_by(query_id) %&gt;%
+        slice_max(pident, with_ties = FALSE)
+    
+    dom_dt &lt;- rbind.data.frame(filtered_dom, filtered_dom_three)
+    
+    dom_dt &lt;- dom_dt %&gt;% dplyr::mutate(fullname = query_id) %&gt;% tidyr::separate(query_id, sep = &quot;\\.\\.&quot;, into = c(&quot;gene_oi&quot;, &quot;locus_tag&quot;))
+    
+    ortho_group$GCA_022539475.1_USP_GDom_1.0
+    
+    grep(paste(dom_dt$subject_id, collapse = &quot;|&quot;), ortho_group$GCA_022539475.1_USP_GDom_1.0)
+    
+    gene_of_interest &lt;- c()
+    locus_of_interest &lt;- c()
+    fullname_of_interest &lt;- c()
+    for(i in 1:nrow(ortho_group)){
+        #i = 971
+        print(i/nrow(ortho_group))
+        ofin &lt;- ortho_group[i,]$GCA_022539475.1_USP_GDom_1.
+        ofinc &lt;- unlist(strsplit(ofin, &quot;, &quot;))
+        sel_dom &lt;- dom_dt[dom_dt$subject_id %in% ofinc,]
+        g_oi &lt;- paste(unique(sel_dom$gene_oi), collapse = &quot;, &quot;)
+        lt_oi &lt;- paste(unique(sel_dom$locus_tag), collapse = &quot;, &quot;)
+        fn_oi &lt;- paste(unique(sel_dom$fullname), collapse = &quot;, &quot;)
+        if(nrow(sel_dom)&gt;0){
+            gene_of_interest &lt;- c(gene_of_interest, g_oi) 
+            locus_of_interest &lt;- c(locus_of_interest, lt_oi)
+            fullname_of_interest &lt;- c(fullname_of_interest, fn_oi)
+        }else{
+            gene_of_interest &lt;- c(gene_of_interest, NA) 
+            locus_of_interest &lt;- c(locus_of_interest, NA)
+            fullname_of_interest &lt;- c(fullname_of_interest, NA)
+        }
+    }
+    updated_ortho_group &lt;- cbind.data.frame(ortho_group, gene_of_interest, locus_of_interest, fullname_of_interest)
+    poly_ortho_group &lt;- updated_ortho_group[!is.na(updated_ortho_group$gene_of_interest),]
+    
+    write.xlsx(poly_ortho_group, &quot;./polysaccharide_ortho_group.xlsx&quot;)
+    
+    poly_ortho_group %&gt;% left_join(summary_dt, by = &quot;Orthogroup&quot;)
+    poly_ortho_group_join &lt;- summary_dt %&gt;% right_join(poly_ortho_group, by = &quot;Orthogroup&quot;)
+    poly_ortho_group_join[1:5,1:5]
+    
+    write.xlsx(poly_ortho_group_join, &quot;./polysaccharide_ortho_group_join.xlsx&quot;)
+        </code></pre></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
